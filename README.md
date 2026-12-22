@@ -11,3 +11,9 @@ Compose your test ecosystem with any combination of publicly available implement
 [ga4gh/passport-playground-compute](https://github.com/ga4gh/passport-playground-compute)
 
 [ga4gh/passport-playground-drs](https://github.com/ga4gh/passport-playground-drs)
+
+## Conformance testing
+
+The `conformance/` directory tests the playground components against the AAI spec, one
+file per role and clause. See [conformance/README.md](conformance/README.md) for how to run
+it and what it covers.

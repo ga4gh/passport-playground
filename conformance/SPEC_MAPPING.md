@@ -4,9 +4,9 @@ Every normative clause in the AAI "Conformance for ..." sections and the
 GA4GH Visa Format, with the test that checks it and its status.
 
 Source: the AAI v2.0 draft (`2.0-draft-agearh-tst`, `AAI/AAIConnectProfile.md`
-and `AAI/ga4gh_passport_v1.md`). Clause text was extracted from that branch
-only. The v1.2 text on `master` has the same sections; re-run the extraction
-against `master` before treating v1.2 results as final.
+and `AAI/ga4gh_passport_v1.md`). Checked against v1.2 (`master`): the
+"Conformance for ..." sections and the Visa Format text are identical in both
+versions (`diff -w`), so this mapping applies to both.
 
 Status key:
 

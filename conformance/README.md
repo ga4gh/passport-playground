@@ -59,8 +59,9 @@ With no settings at all, all 21 tests skip. Nothing is reported as a pass.
 
 ## Scope and limits
 
-- The clause list is from the AAI v2.0 draft. The v1.2 `Conformance for` sections on `master`
-  need the same extraction before v1.2 results are final.
+- The clause list is from the AAI v2.0 draft. The v1.2 `Conformance for` sections and the
+  Visa Format text on `master` are identical to it (checked with `diff -w`), so the same
+  clauses apply to v1.2.
 - Signature checks use the JWT header only (`alg` is not `none`); JWKS-based signature
   verification is not written yet.
 - No test covers Task-Specific Tokens (2.0 draft only). None of the 2.0 conformance clauses names them.
